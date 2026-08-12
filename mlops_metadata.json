@@ -1,0 +1,26 @@
+{
+    "project_name": "Student Skill Gap Prediction",
+    "dataset": "skill_gap_mlops_raw_1000.xlsx",
+    "dataset_records": 1000,
+    "dataset_features": 25,
+    "target_column": "Skill_Gap_Level",
+    "target_classes": [
+        "Critical",
+        "High",
+        "Low",
+        "Moderate"
+    ],
+    "model_selected": "Logistic Regression",
+    "cross_validation_folds": 5,
+    "cross_validation_mean_accuracy": 0.9190000000000002,
+    "cross_validation_std": 0.012409673645990868,
+    "test_accuracy": 0.925,
+    "test_precision": 0.9280935534591195,
+    "test_recall": 0.925,
+    "test_f1_score": 0.9257386687081748,
+    "feature_store": "Feast",
+    "feast_project": "skill_gap",
+    "feature_view": "student_skill_features",
+    "model_artifact": "skill_gap_production_model.joblib",
+    "created_at": "2026-08-12T06:15:38.674381"
+}

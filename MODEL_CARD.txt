@@ -1,0 +1,99 @@
+
+============================================================
+              STUDENT SKILL GAP PREDICTION
+                       MODEL CARD
+============================================================
+
+PROJECT
+-------
+Student Skill Gap Prediction using MLOps
+
+DATASET
+-------
+Records: 1000
+Target: Skill_Gap_Level
+
+Target Classes:
+Critical, High, Low, Moderate
+
+SELECTED MODEL
+--------------
+Logistic Regression
+
+MODEL VALIDATION
+----------------
+Cross-validation folds: 5
+
+Mean CV Accuracy:
+91.90%
+
+CV Standard Deviation:
+1.24%
+
+TEST PERFORMANCE
+----------------
+Accuracy:
+92.50%
+
+Precision:
+92.81%
+
+Recall:
+92.50%
+
+F1-Score:
+92.57%
+
+FEATURE STORE
+-------------
+Technology: Feast
+Project: skill_gap
+Entity: student
+Feature View: student_skill_features
+
+MODEL STORAGE
+-------------
+Technology: Joblib
+
+PRODUCTION MODEL
+----------------
+skill_gap_production_model.joblib
+
+MONITORING
+----------
+- Prediction distribution
+- Prediction confidence
+- Data drift
+- Actual vs predicted distribution
+
+INTENDED USE
+------------
+The model is intended to demonstrate automated prediction
+of student skill-gap categories for educational analytics
+and MLOps experimentation.
+
+LIMITATIONS
+-----------
+The dataset is a synthetic/student-generated dataset.
+Predictions should not be treated as definitive assessments
+of an individual student's actual ability.
+
+The model should be retrained and re-evaluated when
+substantial changes occur in the input data distribution.
+
+REPRODUCIBILITY
+---------------
+The project contains:
+
+- Production model
+- Feature data
+- Feast configuration
+- Prediction results
+- Monitoring report
+- Metadata
+- Requirements
+- Pipeline documentation
+
+============================================================
+                    END OF MODEL CARD
+============================================================
